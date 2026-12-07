@@ -1,4 +1,5 @@
 # שיעור 01 – תמונת העל של Full Stack
+//Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 ## מטרת השיעור
 להבין את המבנה הבסיסי של אפליקציית Web ואת התקשורת בין:
