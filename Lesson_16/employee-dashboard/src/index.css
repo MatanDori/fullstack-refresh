@@ -1,0 +1,455 @@
+
+/* =========================
+   Global Settings
+   ========================= */
+
+:root {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1e293b;
+  background: #f1f5f9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  min-height: 100vh;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+
+/* =========================
+   Header
+   ========================= */
+
+.dashboard-header {
+  background: #172554;
+  color: white;
+  padding: 28px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.dashboard-header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.dashboard-header p {
+  color: #cbd5e1;
+}
+
+
+/* =========================
+   General Card
+   ========================= */
+
+.card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
+}
+
+
+/* =========================
+   Company Information
+   ========================= */
+
+.company-info {
+  margin-bottom: 20px;
+}
+
+.company-info p {
+  margin-top: 6px;
+  color: #64748b;
+}
+
+
+/* =========================
+   Statistics
+   ========================= */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.stat-item {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.stat-item p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.stat-item h2 {
+  font-size: 32px;
+  margin-top: 8px;
+}
+
+.company-status {
+  margin-top: 16px;
+  font-weight: 600;
+}
+
+.status-message {
+  margin-top: 12px;
+}
+
+
+/* =========================
+   Employee Actions
+   ========================= */
+
+.employee-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.employee-actions input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.employee-actions button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.employee-actions button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.employee-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+/* =========================
+   Employee Status Filter
+   ========================= */
+
+.status-filter {
+  padding: 10px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.status-filter:hover {
+  border-color: #2563eb;
+}
+
+.status-filter:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+
+/* =========================
+   Employee List
+   ========================= */
+
+.employee-list-title {
+  margin-bottom: 20px;
+}
+
+.employee-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+
+/* =========================
+   Employee Card
+   ========================= */
+
+.employee-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+  background: #ffffff;
+}
+
+.employee-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.employee-avatar {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dbeafe;
+  color: #1d4ed8;
+  border-radius: 50%;
+  font-weight: 600;
+}
+
+.employee-card h3 {
+  font-size: 17px;
+}
+
+.employee-role {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.employee-department {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 12px;
+  margin-bottom: 10px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.employee-status {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.employee-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.employee-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+
+/* =========================
+   Employee Action Buttons
+   ========================= */
+
+.status-button,
+.delete-button {
+  background-color: transparent;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.status-button {
+  color: #2563eb;
+  border: 1px solid #2563eb;
+}
+
+.status-button:hover {
+  background-color: #eff6ff;
+}
+
+.delete-button {
+  color: #dc2626;
+  border: 1px solid #dc2626;
+}
+
+.delete-button:hover {
+  background-color: #fef2f2;
+}
+
+.status-button:focus-visible,
+.delete-button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+
+/* =========================
+   Add Employee Form
+   ========================= */
+
+.add-employee-form h2 {
+  margin: 0 0 24px;
+  color: #1e293b;
+}
+
+.form-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.form-field input:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 1px;
+}
+
+.form-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.form-checkbox input {
+  accent-color: #2563eb;
+  width: 17px;
+  height: 17px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+
+/* =========================
+   Form Buttons
+   ========================= */
+
+.save-button,
+.cancel-button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.save-button {
+  background-color: #2563eb;
+  color: white;
+  border: 1px solid #2563eb;
+}
+
+.save-button:hover {
+  background-color: #1d4ed8;
+}
+
+.cancel-button {
+  background-color: transparent;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+}
+
+.cancel-button:hover {
+  background-color: #f1f5f9;
+}
+
+.save-button:focus-visible,
+.cancel-button:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
+
+
+/* =========================
+   Responsive Layout
+   ========================= */
+
+@media (max-width: 900px) {
+  .employee-grid,
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .form-fields {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  #root {
+    padding: 12px;
+  }
+
+  .employee-grid,
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .employee-actions {
+    flex-direction: column;
+  }
+}
+/* Form validation */
+
+.form-error {
+  color: #dc2626;
+  font-size: 13px;
+  font-weight: 500;
+}
