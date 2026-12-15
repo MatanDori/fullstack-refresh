@@ -1,0 +1,50 @@
+/* =========================
+   Home Page
+   ========================= */
+
+.home-page {
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 48px 24px;
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
+}
+
+.home-page h1 {
+  font-size: 36px;
+  color: #172554;
+}
+
+.home-page p {
+  font-size: 18px;
+  color: #64748b;
+}
+
+.home-page button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 12px;
+  transition: background-color 0.2s;
+}
+
+.home-page button:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+  .home-page h1 {
+    font-size: 28px;
+  }
+}
