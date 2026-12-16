@@ -1,0 +1,53 @@
+/* =========================
+   Navigation Bar
+   ========================= */
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+  background: #172554;
+  border-radius: 12px;
+}
+
+.navbar a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.navbar a:hover {
+  background-color: #1e3a8a;
+  color: white;
+}
+
+.navbar a.active {
+  background-color: #2563eb;
+  color: white;
+  font-weight: 600;
+}
+
+.navbar a:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    gap: 6px;
+    padding: 12px;
+  }
+
+  .navbar a {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+}

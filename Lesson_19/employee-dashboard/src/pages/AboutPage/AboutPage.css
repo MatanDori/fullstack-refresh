@@ -1,0 +1,27 @@
+/* =========================
+   About Page
+   ========================= */
+
+.about-page {
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 40px;
+  min-height: 280px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
+}
+
+.about-page h1 {
+  color: #172554;
+  font-size: 30px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.about-page p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
